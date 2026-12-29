@@ -24,7 +24,7 @@
 | Направление | Стек |
 | :--- | :--- |
 | **Backend** | Go, Python, Django, PHP, Node.js |
-| **Data & Research** | Python, NumPy, Pandas, Jupyter Notebook |
+| **Data & Research** | Python, NumPy, Pandas |
 | **DevOps & Tools** | Linux, Bash, Git, Docker |
 
 ---
